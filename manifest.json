@@ -1,0 +1,22 @@
+{
+  "submission_id": "UPUP5013/jingzhang-ai-commons",
+  "proposal_title_cn": "京张智脉：百年铁路上的AI开源城市客厅",
+  "proposal_title_en": "Jing-Zhang AI Commons",
+  "author_handle": "UPUP5013",
+  "generated_on": "2026-08-08",
+  "language": "zh-CN",
+  "status": "draft_ready_for_author_review",
+  "notes": [
+    "当前边界为概念表达临时边界；以征集方官方红线/数据包为准。"
+  ],
+  "required_assets": [
+    "proposal.md",
+    "data/design_matrix.json",
+    "data/metrics.json",
+    "data/sources.json",
+    "geo/*.geojson",
+    "visual/*.png",
+    "visual/index.html",
+    "docs/submission_summary.pdf"
+  ]
+}
